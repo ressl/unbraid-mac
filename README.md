@@ -1,5 +1,6 @@
 <p align="center">
   <img src=".github/banner.png" alt="unbraid: every app, its own exit. Per-app VPN routing for macOS, free and open source." width="760">
+  <a href="https://buymeacoffee.com/ressl"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
 
 <p align="center">
@@ -380,3 +381,10 @@ Tailscale or SagerNet. Product names belong to their owners.
 
 unbraid is published by Quiet Crafts. Parts of the code and of the text in this repository were written with the
 help of AI tools. The developer reviews and tests every change before it is released.
+
+---
+
+<!-- ressl-footer -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
+
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
